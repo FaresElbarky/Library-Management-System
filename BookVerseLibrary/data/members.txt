@@ -1,0 +1,5 @@
+12|fares|fares@gmail.com|4
+241000000|Fares Khaled|Fares@Example.com|4
+241001124|Omar Ezz|OmarEzz@outlook,com|4
+241000001|Muhammed Alaa|MuhammedA@hotmail.com|4
+241000002|Yassin Mohamed|Yasoo@yahoo.edu|4

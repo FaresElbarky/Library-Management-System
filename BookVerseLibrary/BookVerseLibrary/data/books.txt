@@ -1,0 +1,3 @@
+B001|Clean Code|Robert Martin|Programming|Available
+B002|Java Basics|John Smith|Programming|Available
+B003|OOP Concepts|Sara Ahmed|Education|Borrowed
